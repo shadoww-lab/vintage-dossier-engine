@@ -1,0 +1,121 @@
+name: Render video (matrix)
+
+# Renders a Remotion composition MUTED, split across parallel workers.
+# The voice-over / SFX mix is NOT in this repo: download the "muted" artifact and mux it locally
+# (tools/actions-render.sh does this). Delete the run afterwards to keep the video private.
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Composition ID (from src/Root.tsx)"
+        required: true
+        default: "VictorLustig1925"
+      workers:
+        description: "Parallel workers (1-20 on the free plan)"
+        required: true
+        default: "15"
+      entry:
+        description: "Remotion entry point"
+        required: true
+        default: "src/index.ts"
+
+env:
+  ENTRY: ${{ inputs.entry }}
+  COMP: ${{ inputs.composition }}
+  WORKERS: ${{ inputs.workers }}
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      frames: ${{ steps.frames.outputs.total }}
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - id: frames
+        run: |
+          npx remotion compositions "$ENTRY" > comps.txt
+          cat comps.txt
+          TOTAL=$(awk -v id="$COMP" '$1==id {print $4}' comps.txt | tail -n1)
+          if [ -z "$TOTAL" ]; then echo "Composition $COMP not found"; exit 1; fi
+          echo "total=$TOTAL" >> "$GITHUB_OUTPUT"
+      - id: matrix
+        run: |
+          LIST=$(python3 -c "import json,os;n=max(1,min(20,int(os.environ['WORKERS'])));print(json.dumps(list(range(n))))")
+          echo "matrix=$LIST" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/remotion
+          key: remotion-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npm ci --no-audit --no-fund
+      - name: Frame range
+        env:
+          TOTAL: ${{ needs.prepare.outputs.frames }}
+          W: ${{ matrix.worker }}
+        run: |
+          N=$WORKERS
+          FPW=$((TOTAL / N))
+          S=$((W * FPW))
+          E=$((S + FPW - 1))
+          if [ "$W" -eq "$((N - 1))" ]; then E=$((TOTAL - 1)); fi
+          echo "START=$S" >> "$GITHUB_ENV"
+          echo "END=$E" >> "$GITHUB_ENV"
+          echo "worker $W -> frames $S-$E of $TOTAL"
+      - name: Render muted chunk
+        run: |
+          mkdir -p out
+          npx remotion render "$ENTRY" "$COMP" "out/chunk_${W}.mp4" \
+            --frames=$START-$END --muted --concurrency=4 --crf=17 --log=error
+        env:
+          W: ${{ matrix.worker }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.worker }}
+          path: out/
+          if-no-files-found: error
+          retention-days: 1
+
+  merge:
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: chunks
+      - name: Join chunks
+        run: |
+          ls -la chunks
+          : > list.txt
+          for f in $(ls chunks/*.mp4 | sort -V); do echo "file '$f'" >> list.txt; done
+          cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy muted.mp4
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 muted.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muted
+          path: muted.mp4
+          if-no-files-found: error
+          retention-days: 1

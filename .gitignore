@@ -1,0 +1,13 @@
+node_modules/
+.dailies/
+out/
+*.log
+
+# audio and viewer-provided material never go into the public repo
+public/**/mix.mp3
+public/**/mix.wav
+public/**/voice/
+public/**/in/
+
+# keep the repo light: the old synth fallback library is not needed for rendering
+public/sfx_studio_fallback/
