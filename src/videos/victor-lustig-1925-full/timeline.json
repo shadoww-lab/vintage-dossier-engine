@@ -1,0 +1,1418 @@
+{
+ "duration": 121.0,
+ "ev": {
+  "L_priv": {
+   "kind": "type",
+   "t": 1.0,
+   "cps": 11,
+   "text": "PRIVATE"
+  },
+  "L_inv": {
+   "kind": "type",
+   "t": 1.7,
+   "cps": 11,
+   "text": "INVITATION"
+  },
+  "L_gov": {
+   "kind": "type",
+   "t": 2.85,
+   "cps": 28,
+   "text": "FROM: THE FRENCH GOVERNMENT"
+  },
+  "L_extra": {
+   "kind": "type",
+   "t": 4.55,
+   "cps": 22,
+   "text": "THE MESSAGE IS EXTRAORDINARY"
+  },
+  "L_paris": {
+   "kind": "type",
+   "t": 6.6,
+   "cps": 26,
+   "text": "PARIS · 1925"
+  },
+  "L_tower": {
+   "kind": "type",
+   "t": 7.15,
+   "cps": 22,
+   "text": "TOUR EIFFEL · 324 M"
+  },
+  "L_scrap": {
+   "kind": "type",
+   "t": 10.55,
+   "cps": 24,
+   "text": "FOR SCRAP · 7,300 TONNES"
+  },
+  "L_bid": {
+   "kind": "type",
+   "t": 13.25,
+   "cps": 9,
+   "text": "BIDDER: YOU"
+  },
+  "L_rid": {
+   "kind": "type",
+   "t": 16.05,
+   "cps": 24,
+   "text": "SOUNDS RIDICULOUS?"
+  },
+  "L_but": {
+   "kind": "type",
+   "t": 17.0,
+   "cps": 20,
+   "text": "BUT IN"
+  },
+  "L_year2": {
+   "kind": "type",
+   "t": 17.9,
+   "cps": 22,
+   "text": "PARIS · 1925"
+  },
+  "L_case": {
+   "kind": "type",
+   "t": 18.82,
+   "cps": 26,
+   "text": "CASE FILE Nº 1925"
+  },
+  "L_name": {
+   "kind": "type",
+   "t": 19.5,
+   "cps": 13,
+   "text": "VICTOR LUSTIG"
+  },
+  "L_role": {
+   "kind": "type",
+   "t": 20.15,
+   "cps": 24,
+   "text": "CONFIDENCE MAN · ALIAS 'COUNT' LUSTIG"
+  },
+  "L_conv": {
+   "kind": "type",
+   "t": 20.78,
+   "cps": 26,
+   "text": "CONVINCED WEALTHY BUSINESSMEN"
+  },
+  "L_let1": {
+   "kind": "type",
+   "t": 23.2,
+   "cps": 24,
+   "text": "THE EIFFEL TOWER IS TO BE SOLD"
+  },
+  "L_let2": {
+   "kind": "type",
+   "t": 24.05,
+   "cps": 24,
+   "text": "FOR SCRAP · BIDS INVITED"
+  },
+  "L_under": {
+   "kind": "type",
+   "t": 26.02,
+   "cps": 20,
+   "text": "LUSTIG UNDERSTOOD"
+  },
+  "L_over": {
+   "kind": "type",
+   "t": 26.95,
+   "cps": 24,
+   "text": "MOST PEOPLE OVERLOOK THIS"
+  },
+  "L_driven": {
+   "kind": "type",
+   "t": 28.8,
+   "cps": 26,
+   "text": "SOMETIMES · DRIVEN BY"
+  },
+  "L_amb": {
+   "kind": "type",
+   "t": 32.15,
+   "cps": 10,
+   "text": "AMBITION"
+  },
+  "L_insec": {
+   "kind": "type",
+   "t": 33.2,
+   "cps": 10,
+   "text": "INSECURITY"
+  },
+  "L_desire": {
+   "kind": "type",
+   "t": 34.6,
+   "cps": 22,
+   "text": "DESIRE TO FEEL IMPORTANT"
+  },
+  "L_use": {
+   "kind": "type",
+   "t": 37.3,
+   "cps": 26,
+   "text": "HE KNEW HOW TO USE IT"
+  },
+  "L_people": {
+   "kind": "type",
+   "t": 39.25,
+   "cps": 24,
+   "text": "AGAINST PEOPLE"
+  },
+  "L_crillon": {
+   "kind": "type",
+   "t": 40.2,
+   "cps": 26,
+   "text": "HÔTEL DE CRILLON · PARIS"
+  },
+  "L_meet": {
+   "kind": "type",
+   "t": 42.0,
+   "cps": 24,
+   "text": "SECRET MEETING"
+  },
+  "L_dealers": {
+   "kind": "type",
+   "t": 43.45,
+   "cps": 24,
+   "text": "SCRAP-METAL DEALERS"
+  },
+  "L_exp": {
+   "kind": "type",
+   "t": 45.15,
+   "cps": 26,
+   "text": "TOO EXPENSIVE TO MAINTAIN"
+  },
+  "L_quiet": {
+   "kind": "type",
+   "t": 50.55,
+   "cps": 12,
+   "text": "SELL IT QUIETLY"
+  },
+  "L_nopub": {
+   "kind": "type",
+   "t": 52.65,
+   "cps": 24,
+   "text": "AVOID PUBLIC CONTROVERSY"
+  },
+  "L_sec": {
+   "kind": "type",
+   "t": 54.35,
+   "cps": 16,
+   "text": "THE SECRECY"
+  },
+  "L_val": {
+   "kind": "type",
+   "t": 55.6,
+   "cps": 24,
+   "text": "SEEMED EVEN MORE VALUABLE"
+  },
+  "L_poi": {
+   "kind": "type",
+   "t": 58.02,
+   "cps": 26,
+   "text": "PERSON OF INTEREST"
+  },
+  "L_pois": {
+   "kind": "type",
+   "t": 59.05,
+   "cps": 12,
+   "text": "ANDRÉ POISSON"
+  },
+  "L_dealer": {
+   "kind": "type",
+   "t": 59.95,
+   "cps": 24,
+   "text": "SCRAP-METAL DEALER · PARIS"
+  },
+  "L_int": {
+   "kind": "type",
+   "t": 60.75,
+   "cps": 24,
+   "text": "BECAME PARTICULARLY INTERESTED"
+  },
+  "L_est": {
+   "kind": "type",
+   "t": 62.15,
+   "cps": 26,
+   "text": "HE WANTED TO ESTABLISH HIMSELF"
+  },
+  "L_comm": {
+   "kind": "type",
+   "t": 63.65,
+   "cps": 24,
+   "text": "PARIS'S WEALTHY BUSINESS COMMUNITY"
+  },
+  "L_rec": {
+   "kind": "type",
+   "t": 66.2,
+   "cps": 24,
+   "text": "LUSTIG RECOGNIZED"
+  },
+  "L_expl": {
+   "kind": "type",
+   "t": 67.25,
+   "cps": 24,
+   "text": "AND EXPLOITED IT"
+  },
+  "L_c1": {
+   "kind": "type",
+   "t": 69.2,
+   "cps": 24,
+   "text": "1. THE TOWER IS SOLD FOR SCRAP."
+  },
+  "L_c2": {
+   "kind": "type",
+   "t": 70.42,
+   "cps": 26,
+   "text": "2. A PERSONAL PAYMENT SECURES THE DEAL."
+  },
+  "L_pers": {
+   "kind": "type",
+   "t": 72.55,
+   "cps": 26,
+   "text": "PERSONAL PAYMENT"
+  },
+  "L_paid": {
+   "kind": "type",
+   "t": 73.15,
+   "cps": 16,
+   "text": "POISSON PAID"
+  },
+  "L_route": {
+   "kind": "type",
+   "t": 74.35,
+   "cps": 24,
+   "text": "DISAPPEARED WITH THE MONEY"
+  },
+  "L_strange": {
+   "kind": "type",
+   "t": 76.35,
+   "cps": 30,
+   "text": "BUT THE STRANGEST PART..."
+  },
+  "L_decep": {
+   "kind": "type",
+   "t": 77.2,
+   "cps": 26,
+   "text": "WASN'T THE DECEPTION"
+  },
+  "L_emb": {
+   "kind": "type",
+   "t": 79.8,
+   "cps": 26,
+   "text": "SO EMBARRASSED BY BEING FOOLED"
+  },
+  "L_avoid": {
+   "kind": "type",
+   "t": 82.65,
+   "cps": 30,
+   "text": "AVOIDED EXPOSING THE FRAUD"
+  },
+  "L_silence": {
+   "kind": "type",
+   "t": 84.5,
+   "cps": 16,
+   "text": "SILENCE"
+  },
+  "L_disc": {
+   "kind": "type",
+   "t": 85.6,
+   "cps": 26,
+   "text": "LUSTIG HAD DISCOVERED"
+  },
+  "L_pride": {
+   "kind": "type",
+   "t": 86.95,
+   "cps": 14,
+   "text": "PRIDE"
+  },
+  "L_vpride": {
+   "kind": "type",
+   "t": 88.05,
+   "cps": 24,
+   "text": "HIS VICTIM'S PRIDE"
+  },
+  "L_knot": {
+   "kind": "type",
+   "t": 89.3,
+   "cps": 12,
+   "text": "PRIDE"
+  },
+  "L_cover": {
+   "kind": "type",
+   "t": 89.85,
+   "cps": 24,
+   "text": "PART OF THE COVER-UP"
+  },
+  "L_att": {
+   "kind": "type",
+   "t": 92.85,
+   "cps": 16,
+   "text": "ATTEMPT Nº 2"
+  },
+  "L_same": {
+   "kind": "type",
+   "t": 93.4,
+   "cps": 24,
+   "text": "THE SAME SCHEME"
+  },
+  "L_fail": {
+   "kind": "type",
+   "t": 94.7,
+   "cps": 34,
+   "text": "THIS TIME IT FAILED"
+  },
+  "L_ns1": {
+   "kind": "type",
+   "t": 96.62,
+   "cps": 44,
+   "text": "THE EIFFEL TOWER WAS NEVER FOR SALE"
+  },
+  "L_ns2": {
+   "kind": "type",
+   "t": 98.36,
+   "cps": 44,
+   "text": "THERE WAS NO GOVERNMENT DEAL"
+  },
+  "L_auth": {
+   "kind": "type",
+   "t": 100.5,
+   "cps": 36,
+   "text": "NO OFFICIAL AUTHORIZATION"
+  },
+  "L_buyer": {
+   "kind": "type",
+   "t": 102.25,
+   "cps": 36,
+   "text": "NO LEGITIMATE BUYER"
+  },
+  "L_never": {
+   "kind": "type",
+   "t": 102.95,
+   "cps": 22,
+   "text": "NEVER FOR SALE"
+  },
+  "L_notmon": {
+   "kind": "type",
+   "t": 104.22,
+   "cps": 22,
+   "text": "NOT A MONUMENT"
+  },
+  "L_ill": {
+   "kind": "type",
+   "t": 106.05,
+   "cps": 12,
+   "text": "AN ILLUSION"
+  },
+  "L_notdoc": {
+   "kind": "type",
+   "t": 107.8,
+   "cps": 28,
+   "text": "NOT THE DOCUMENTS HE FORGED"
+  },
+  "L_noadv": {
+   "kind": "type",
+   "t": 110.1,
+   "cps": 26,
+   "text": "NOT THE ADVANTAGE"
+  },
+  "L_under2": {
+   "kind": "type",
+   "t": 111.05,
+   "cps": 24,
+   "text": "IT WAS HIS UNDERSTANDING"
+  },
+  "L_amb2": {
+   "kind": "type",
+   "t": 112.05,
+   "cps": 16,
+   "text": "HUMAN AMBITION"
+  },
+  "L_offer": {
+   "kind": "type",
+   "t": 113.65,
+   "cps": 26,
+   "text": "WHAT IS OFFERED"
+  },
+  "L_notbuy": {
+   "kind": "type",
+   "t": 115.4,
+   "cps": 24,
+   "text": "NOT WHAT THEY BUY"
+  },
+  "L_never2": {
+   "kind": "type",
+   "t": 117.0,
+   "cps": 26,
+   "text": "THE TOWER WAS NEVER SOLD"
+  },
+  "L_standing": {
+   "kind": "type",
+   "t": 117.65,
+   "cps": 22,
+   "text": "STILL STANDING"
+  },
+  "L_final": {
+   "kind": "type",
+   "t": 116.98,
+   "cps": 14,
+   "text": "THEY BUY WHAT THEY DESPERATELY WANT TO BELIEVE"
+  }
+ },
+ "flips": {
+  "ff": {
+   "t0": 0,
+   "t1": 0
+  }
+ },
+ "sfx": [
+  {
+   "name": "paper",
+   "t": 0.02,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 0.45,
+   "gain": -12
+  },
+  {
+   "name": "sub",
+   "t": 0.45,
+   "gain": -16
+  },
+  {
+   "name": "stamp",
+   "t": 1.0,
+   "gain": -10
+  },
+  {
+   "name": "paper",
+   "t": 1.15,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 1.72,
+   "gain": -18
+  },
+  {
+   "name": "paper",
+   "t": 4.12,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 5.35,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 5.35,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 6.15,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 6.28,
+   "gain": -23
+  },
+  {
+   "name": "horn",
+   "t": 7.25,
+   "gain": -17
+  },
+  {
+   "name": "gull",
+   "t": 7.9,
+   "gain": -24
+  },
+  {
+   "name": "gull",
+   "t": 9.1,
+   "gain": -25
+  },
+  {
+   "name": "gull",
+   "t": 10.4,
+   "gain": -26
+  },
+  {
+   "name": "impact",
+   "t": 11.05,
+   "gain": -15
+  },
+  {
+   "name": "paper",
+   "t": 12.78,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 13.65,
+   "gain": -19
+  },
+  {
+   "name": "pen",
+   "t": 14.12,
+   "gain": -17
+  },
+  {
+   "name": "stamp",
+   "t": 14.6,
+   "gain": -10
+  },
+  {
+   "name": "sub",
+   "t": 14.6,
+   "gain": -15
+  },
+  {
+   "name": "paper",
+   "t": 15.2,
+   "gain": -18
+  },
+  {
+   "name": "stamp",
+   "t": 15.74,
+   "gain": -8
+  },
+  {
+   "name": "sub",
+   "t": 15.74,
+   "gain": -13
+  },
+  {
+   "name": "pen",
+   "t": 16.25,
+   "gain": -19
+  },
+  {
+   "name": "paper",
+   "t": 16.85,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 17.45,
+   "gain": -11
+  },
+  {
+   "name": "sub",
+   "t": 17.45,
+   "gain": -15
+  },
+  {
+   "name": "paper",
+   "t": 18.62,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 20.42,
+   "gain": -17
+  },
+  {
+   "name": "pen",
+   "t": 20.9,
+   "gain": -18
+  },
+  {
+   "name": "stamp",
+   "t": 21.95,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 21.95,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 22.95,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 24.38,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 24.82,
+   "gain": -8
+  },
+  {
+   "name": "sub",
+   "t": 24.82,
+   "gain": -13
+  },
+  {
+   "name": "paper",
+   "t": 25.78,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 26.9,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 27.55,
+   "gain": -20
+  },
+  {
+   "name": "paper",
+   "t": 28.45,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 30.25,
+   "gain": -19
+  },
+  {
+   "name": "stamp",
+   "t": 30.85,
+   "gain": -11
+  },
+  {
+   "name": "sub",
+   "t": 30.85,
+   "gain": -15
+  },
+  {
+   "name": "paper",
+   "t": 31.95,
+   "gain": -20
+  },
+  {
+   "name": "pin",
+   "t": 32.01,
+   "gain": -23
+  },
+  {
+   "name": "paper",
+   "t": 33.0,
+   "gain": -20
+  },
+  {
+   "name": "pin",
+   "t": 33.06,
+   "gain": -23
+  },
+  {
+   "name": "paper",
+   "t": 34.4,
+   "gain": -20
+  },
+  {
+   "name": "pin",
+   "t": 34.46,
+   "gain": -23
+  },
+  {
+   "name": "string",
+   "t": 35.45,
+   "gain": -16
+  },
+  {
+   "name": "string",
+   "t": 35.9,
+   "gain": -16
+  },
+  {
+   "name": "paper",
+   "t": 37.1,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 38.35,
+   "gain": -19
+  },
+  {
+   "name": "impact",
+   "t": 39.2,
+   "gain": -16
+  },
+  {
+   "name": "stamp",
+   "t": 39.2,
+   "gain": -10
+  },
+  {
+   "name": "sub",
+   "t": 39.2,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 39.9,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 40.05,
+   "gain": -23
+  },
+  {
+   "name": "car",
+   "t": 40.45,
+   "gain": -18
+  },
+  {
+   "name": "car",
+   "t": 41.55,
+   "gain": -19
+  },
+  {
+   "name": "car",
+   "t": 42.65,
+   "gain": -18
+  },
+  {
+   "name": "gull",
+   "t": 43.4,
+   "gain": -25
+  },
+  {
+   "name": "paper",
+   "t": 44.9,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 46.7,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 49.65,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 49.65,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 50.3,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 51.05,
+   "gain": -11
+  },
+  {
+   "name": "pen",
+   "t": 53.4,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 54.1,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 54.55,
+   "gain": -18
+  },
+  {
+   "name": "stamp",
+   "t": 54.95,
+   "gain": -9
+  },
+  {
+   "name": "tick",
+   "t": 55.35,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 55.6,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 55.85,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 56.1,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 56.35,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 56.6,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 56.85,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 57.1,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 57.8,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 60.32,
+   "gain": -17
+  },
+  {
+   "name": "pen",
+   "t": 60.45,
+   "gain": -17
+  },
+  {
+   "name": "stamp",
+   "t": 60.95,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 60.95,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 61.9,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 62.25,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 62.95,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 63.3,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 63.65,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 64.0,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 64.35,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 64.7,
+   "gain": -23
+  },
+  {
+   "name": "pin",
+   "t": 64.3,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 64.6,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 64.9,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 65.2,
+   "gain": -24
+  },
+  {
+   "name": "paper",
+   "t": 66.0,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 66.95,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 67.12,
+   "gain": -17
+  },
+  {
+   "name": "stamp",
+   "t": 68.05,
+   "gain": -8
+  },
+  {
+   "name": "sub",
+   "t": 68.05,
+   "gain": -13
+  },
+  {
+   "name": "paper",
+   "t": 68.88,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 72.08,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 72.42,
+   "gain": -20
+  },
+  {
+   "name": "paper",
+   "t": 72.5,
+   "gain": -19
+  },
+  {
+   "name": "tick",
+   "t": 72.7,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 72.9,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 73.1,
+   "gain": -23
+  },
+  {
+   "name": "stamp",
+   "t": 73.5,
+   "gain": -7
+  },
+  {
+   "name": "sub",
+   "t": 73.5,
+   "gain": -12
+  },
+  {
+   "name": "paper",
+   "t": 74.0,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 74.1,
+   "gain": -23
+  },
+  {
+   "name": "horn",
+   "t": 74.8,
+   "gain": -16
+  },
+  {
+   "name": "gull",
+   "t": 75.3,
+   "gain": -25
+  },
+  {
+   "name": "paper",
+   "t": 76.25,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 78.0,
+   "gain": -19
+  },
+  {
+   "name": "stamp",
+   "t": 78.3,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 78.3,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 79.0,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 79.2,
+   "gain": -22
+  },
+  {
+   "name": "pen",
+   "t": 80.2,
+   "gain": -22
+  },
+  {
+   "name": "stamp",
+   "t": 81.1,
+   "gain": -10
+  },
+  {
+   "name": "sub",
+   "t": 81.1,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 82.45,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 83.55,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 83.98,
+   "gain": -18
+  },
+  {
+   "name": "stamp",
+   "t": 84.3,
+   "gain": -8
+  },
+  {
+   "name": "sub",
+   "t": 84.3,
+   "gain": -13
+  },
+  {
+   "name": "paper",
+   "t": 85.35,
+   "gain": -20
+  },
+  {
+   "name": "tick",
+   "t": 85.85,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 86.1,
+   "gain": -23
+  },
+  {
+   "name": "tick",
+   "t": 86.35,
+   "gain": -23
+  },
+  {
+   "name": "impact",
+   "t": 86.95,
+   "gain": -14
+  },
+  {
+   "name": "pen",
+   "t": 87.15,
+   "gain": -19
+  },
+  {
+   "name": "stamp",
+   "t": 87.35,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 87.35,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 87.9,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 88.05,
+   "gain": -22
+  },
+  {
+   "name": "pin",
+   "t": 88.1,
+   "gain": -22
+  },
+  {
+   "name": "string",
+   "t": 88.12,
+   "gain": -16
+  },
+  {
+   "name": "pin",
+   "t": 89.0,
+   "gain": -22
+  },
+  {
+   "name": "string",
+   "t": 89.05,
+   "gain": -16
+  },
+  {
+   "name": "pin",
+   "t": 89.6,
+   "gain": -22
+  },
+  {
+   "name": "string",
+   "t": 89.65,
+   "gain": -16
+  },
+  {
+   "name": "pin",
+   "t": 89.95,
+   "gain": -22
+  },
+  {
+   "name": "string",
+   "t": 90.0,
+   "gain": -16
+  },
+  {
+   "name": "string",
+   "t": 90.15,
+   "gain": -16
+  },
+  {
+   "name": "stamp",
+   "t": 90.55,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 90.55,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 91.05,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 91.28,
+   "gain": -22
+  },
+  {
+   "name": "pin",
+   "t": 91.34,
+   "gain": -22
+  },
+  {
+   "name": "string",
+   "t": 91.4,
+   "gain": -15
+  },
+  {
+   "name": "string",
+   "t": 92.0,
+   "gain": -16
+  },
+  {
+   "name": "paper",
+   "t": 94.5,
+   "gain": -19
+  },
+  {
+   "name": "stamp",
+   "t": 95.05,
+   "gain": -7
+  },
+  {
+   "name": "sub",
+   "t": 95.05,
+   "gain": -12
+  },
+  {
+   "name": "pen",
+   "t": 95.6,
+   "gain": -17
+  },
+  {
+   "name": "paper",
+   "t": 96.45,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 97.45,
+   "gain": -17
+  },
+  {
+   "name": "pen",
+   "t": 99.05,
+   "gain": -17
+  },
+  {
+   "name": "paper",
+   "t": 100.2,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 101.25,
+   "gain": -17
+  },
+  {
+   "name": "pen",
+   "t": 102.82,
+   "gain": -17
+  },
+  {
+   "name": "stamp",
+   "t": 103.3,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 103.3,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 104.0,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 104.12,
+   "gain": -23
+  },
+  {
+   "name": "burst",
+   "t": 106.0,
+   "gain": -18
+  },
+  {
+   "name": "paper",
+   "t": 107.6,
+   "gain": -20
+  },
+  {
+   "name": "stamp",
+   "t": 108.05,
+   "gain": -11
+  },
+  {
+   "name": "stamp",
+   "t": 108.45,
+   "gain": -11
+  },
+  {
+   "name": "stamp",
+   "t": 108.85,
+   "gain": -11
+  },
+  {
+   "name": "paper",
+   "t": 110.05,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 112.3,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 112.9,
+   "gain": -17
+  },
+  {
+   "name": "stamp",
+   "t": 113.05,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 113.05,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 113.45,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 115.0,
+   "gain": -16
+  },
+  {
+   "name": "stamp",
+   "t": 115.45,
+   "gain": -9
+  },
+  {
+   "name": "sub",
+   "t": 115.45,
+   "gain": -14
+  },
+  {
+   "name": "paper",
+   "t": 116.7,
+   "gain": -19
+  },
+  {
+   "name": "pin",
+   "t": 116.85,
+   "gain": -23
+  },
+  {
+   "name": "pen",
+   "t": 117.98,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 118.35,
+   "gain": -22
+  },
+  {
+   "name": "horn",
+   "t": 117.7,
+   "gain": -19
+  },
+  {
+   "name": "gull",
+   "t": 118.3,
+   "gain": -25
+  },
+  {
+   "name": "gull",
+   "t": 119.1,
+   "gain": -25
+  }
+ ]
+}

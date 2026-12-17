@@ -8,7 +8,8 @@ import { clamp, useSec } from "./kit";
 import { EZ, INK, P2, subPath, dOf, CK, camAt } from "./pro";
 
 // ------------------------------------------------------------------ flags (waving, raise / lower on a pole)
-const FlagArt: React.FC<{ kind: "ar" | "uk"; w: number; h: number }> = ({ kind, w, h }) => kind === "ar" ? <g>
+const FlagArt: React.FC<{ kind: "ar" | "uk" | "fr"; w: number; h: number }> = ({ kind, w, h }) => kind === "fr" ? <g>
+  <rect width={w / 3} height={h} fill="#2f4a8a" /><rect x={w / 3} width={w / 3} height={h} fill="#f2ecdc" /><rect x={(2 * w) / 3} width={w / 3} height={h} fill="#b5322c" /></g> : kind === "ar" ? <g>
   <rect width={w} height={h} fill="#7fb0d8" /><rect y={h / 3} width={w} height={h / 3} fill="#f4efe2" /><circle cx={w / 2} cy={h / 2} r={h * 0.11} fill="#e0a92a" stroke="#9a6d12" strokeWidth={1} /></g> : <g>
   <rect width={w} height={h} fill="#1f3a78" />
   <path d={`M0,0 L${w},${h} M${w},0 L0,${h}`} stroke="#f4efe2" strokeWidth={h * 0.2} />
@@ -16,12 +17,12 @@ const FlagArt: React.FC<{ kind: "ar" | "uk"; w: number; h: number }> = ({ kind, 
   <path d={`M${w / 2},0 L${w / 2},${h} M0,${h / 2} L${w},${h / 2}`} stroke="#f4efe2" strokeWidth={h / 3} />
   <path d={`M${w / 2},0 L${w / 2},${h} M0,${h / 2} L${w},${h / 2}`} stroke="#b8262b" strokeWidth={h / 5} /></g>;
 /** flag on a pole at (x,y = pole foot). up(s) in 0..1 = height on the pole; waves in slices. */
-export const Flag: React.FC<{ x: number; y: number; kind: "ar" | "uk"; size?: number; raise?: [number, number]; lower?: [number, number]; id: string; appear?: number }> = ({ x, y, kind, size = 70, raise, lower, id, appear = -1 }) => {
+export const Flag: React.FC<{ x: number; y: number; kind: "ar" | "uk" | "fr"; size?: number; raise?: [number, number]; lower?: [number, number]; id: string; appear?: number }> = ({ x, y, kind, size = 70, raise, lower, id, appear = -1 }) => {
   const { s } = useSec(); if (s < appear) return null;
   const pop = interpolate(s, [appear, appear + 0.3], [0, 1], { ...clamp, easing: EZ.over });
   let up = 1; if (raise) up = interpolate(s, raise, [0, 1], { ...clamp, easing: EZ.io }); if (lower) up = Math.min(up, interpolate(s, lower, [1, 0], { ...clamp, easing: EZ.io }));
   if (lower && s > lower[1] + 0.05) return null;
-  const w = size, h = kind === "ar" ? size * 0.62 : size * 0.5, H = size * 1.7; const fy = -H + (1 - up) * (H - h - 6); const N = 10;
+  const w = size, h = kind === "ar" ? size * 0.62 : kind === "fr" ? size * 0.66 : size * 0.5, H = size * 1.7; const fy = -H + (1 - up) * (H - h - 6); const N = 10;
   return <g transform={`translate(${x},${y}) scale(${pop})`}>
     <defs>{Array.from({ length: N }, (_, i) => <clipPath key={i} id={`fl${id}${i}`}><rect x={(i * w) / N - 0.5} y={-2} width={w / N + 1} height={h + 4} /></clipPath>)}</defs>
     <line x1={4} y1={6} x2={4 + H * 0.35} y2={8} stroke="rgba(0,0,0,0.3)" strokeWidth={4} />
